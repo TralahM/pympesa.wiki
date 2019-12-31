@@ -1,4 +1,4 @@
-- [Overview](../overview)
-- [Getting Started](../getting_started)
-- [Tutorials](../tutorials)
-- [How To's](../how_tos)
+- [Overview](./overview)
+- [Getting Started](./getting_started)
+- [Tutorials](./tutorials)
+- [How To's](./how_tos)
